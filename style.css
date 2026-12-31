@@ -13,16 +13,23 @@
   box-sizing: border-box;
 }
 
+html {
+  background: linear-gradient(160deg, #243C36 0%, #1B2C28 100%);
+  min-height: 100%;
+  padding: 36px 18px;
+}
+
 body {
- background: linear-gradient(135deg, #CBE3E8 0%, #F4EFE4 60%, #FBE7CA 100%);
-  background-attachment: fixed;
-  min-height: 100vh;
+  background-color: #FCF7EE;
+  background-image: none;
   color: var(--ink);
   font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
   max-width: 960px;
   margin: 0 auto;
-  padding: 28px 24px 48px 24px;
+  padding: 36px 44px 52px 44px;
   line-height: 1.72;
+  border-radius: 10px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.28);
 }
 
 .masthead {
