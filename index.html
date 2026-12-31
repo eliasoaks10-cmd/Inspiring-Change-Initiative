@@ -2,189 +2,71 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Our Mission | Inspiring Change Initiative</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inspiring Change Initiative</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
+  <header class="masthead">
+    <p class="eyebrow">est. 2026 &middot; a small space for honest living</p>
     <h1><a href="index.html">Inspiring Change Initiative</a></h1>
+    <p class="tagline">real faith, steady growth, and figuring out what comes next.</p>
   </header>
 
-  <nav>
-    <a href="change.html">Inspiring Change</a>
-    <a href="truth.html">Speaking Truth</a>
-    <a href="hearing-god.html">Hearing From God</a>
+  <nav class="chapter-links">
+    <a href="change.html">inspiring change</a>
+    <span class="dot">&middot;</span>
+    <a href="truth.html">speaking truth</a>
+    <span class="dot">&middot;</span>
+    <a href="hearing-god.html">hearing from god</a>
   </nav>
 
   <div class="page-layout">
     <main>
       <h2>Our Mission</h2>
-      <p>Inspiring Change Initiative exists to help people find real success in life and impact the world.</p>
-      <p>Write the next paragraph describing your mission in depth here. Add as many p tags as you need.</p>
+      <p class="lead">We started this because life gets noisy fast, and most people don't need another lecture—they need a place to slow down, hear the truth, and actually grow.</p>
+
+      <p>Inspiring Change Initiative exists to help people find real direction, live with purpose, and leave things better than they found them. Write out the rest of your story right here in your own voice—keep paragraphs uneven, like a real letter.</p>
+
+      <blockquote class="pull-quote">
+        &ldquo;Put one short sentence, verse, or honest thought here that you want people to remember even if they skim the rest.&rdquo;
+        <cite>&mdash; source or short note</cite>
+      </blockquote>
+
+      <p>Add another short paragraph here about what people can expect when they read through these chapters.</p>
+
+      <p class="section-break">* &nbsp; * &nbsp; *</p>
+
+      <p class="quiet-note">Read any of the three chapters up top whenever you feel like it—there's no right order.</p>
     </main>
 
     <aside>
-      <div class="caption-box">
-        <h3>A Closer Look</h3>
-        <p>Use this box to share a story or go deeper into one part of your mission.</p>
+      <div class="scrap scrap-one">
+        <span class="scrap-label">note 01</span>
+        <h3>Why this looks simple</h3>
+        <p>Write a quick personal note or a short real-life story here instead of a formal summary.</p>
       </div>
 
-      <div class="caption-box">
-        <h3>Key Story</h3>
-        <p>Add another story, verse, or real-life example here.</p>
+      <div class="scrap scrap-two">
+        <span class="scrap-label">worth keeping</span>
+        <p class="handwritten">&ldquo;Add a verse, a quote you love, or a quick reminder for someone having a rough week.&rdquo;</p>
+        <p class="small-meta">kept in the margin</p>
       </div>
+
+      <!-- Later, when you have a photo saved in your folder, delete these comment markers to tape it in:
+      <figure class="polaroid">
+        <img src="your-photo.jpg" alt="Short description of the photo">
+        <figcaption>a quick handwritten-style caption</figcaption>
+      </figure>
+      -->
     </aside>
   </div>
 
-</body>
-</html>
-```
-
-### 2. `style.css`
-```css
-:root {
-  --cream: #f8f5ee;
-  --beige: #efe9dc;
-  --forest: #244a35;
-  --spruce: #496e57;
-  --text: #2c241d;
-}
-
-body {
-  background-color: var(--cream);
-  color: var(--text);
-  font-family: Georgia, serif;
-  line-height: 1.6;
-  max-width: 1050px;
-  margin: 0 auto;
-  padding: 0 24px 60px 24px;
-}
-
-header {
-  text-align: center;
-  padding: 32px 0 20px 0;
-}
-
-header h1 {
-  margin: 0;
-  font-size: 2.2rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-header h1 a {
-  color: var(--forest);
-  text-decoration: none;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 32px;
-  border-top: 1px solid var(--spruce);
-  border-bottom: 3px solid var(--forest);
-  padding: 12px 0;
-  margin-bottom: 44px;
-}
-
-nav a {
-  color: var(--spruce);
-  text-decoration: none;
-  font-weight: bold;
-  letter-spacing: 0.5px;
-  padding-bottom: 4px;
-}
-
-nav a.active {
-  color: var(--forest);
-  border-bottom: 2px solid var(--forest);
-}
-
-.page-layout {
-  display: flex;
-  gap: 40px;
-  align-items: flex-start;
-}
-
-main {
-  flex: 2;
-  font-size: 1.05rem;
-}
-
-main h2 {
-  color: var(--forest);
-  margin-top: 0;
-  margin-bottom: 12px;
-  font-size: 1.6rem;
-}
-
-aside {
-  flex: 1;
-  position: sticky;
-  top: 24px;
-}
-
-.caption-box {
-  background-color: var(--beige);
-  border: 2px solid var(--forest);
-  border-radius: 6px;
-  padding: 18px;
-  margin-bottom: 24px;
-}
-
-.caption-box h3 {
-  color: var(--forest);
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-.caption-box p {
-  font-size: 0.92rem;
-  margin-bottom: 0;
-}
-```[cite: 3]
-
-### 3. `change.html`
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Inspiring Change | Inspiring Change Initiative</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <header>
-    <h1><a href="index.html">Inspiring Change Initiative</a></h1>
-  </header>
-
-  <nav>
-    <a href="change.html" class="active">Inspiring Change</a>
-    <a href="truth.html">Speaking Truth</a>
-    <a href="hearing-god.html">Hearing From God</a>
-  </nav>
-
-  <div class="page-layout">
-    <main>
-      <h2>Inspiring Change</h2>
-      <p>Write your main paragraph about inspiring change here.</p>
-      <p>Add as many paragraphs as you need to share your message.</p>
-    </main>
-
-    <aside>
-      <div class="caption-box">
-        <h3>A Closer Look</h3>
-        <p>Share a story or example about inspiring change here.</p>
-      </div>
-
-      <div class="caption-box">
-        <h3>Key Verse or Thought</h3>
-        <p>Add another verse, quote, or real-life example here.</p>
-      </div>
-    </aside>
-  </div>
+  <footer class="site-footer">
+    <p>Inspiring Change Initiative &mdash; written and built from scratch.</p>
+    <p class="footer-note">Thanks for stopping by. Good things take time.</p>
+  </footer>
 
 </body>
 </html>
