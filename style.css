@@ -1,12 +1,12 @@
 :root {
-  --paper: #F4EFE6;
-  --ivory: #FAF7F0;
-  --sage-slip: #E7ECE3;
-  --ink: #2E2D29;
-  --ink-soft: #5C5952;
-  --terracotta: #9E523A;
-  --sage: #4D6353;
-  --rule: #CEC4B3;
+  --paper: #F7EBDA;
+  --ivory: #FFFBF5;
+  --sage-slip: #E5EFE8;
+  --ink: #2C231D;
+  --ink-soft: #635347;
+  --terracotta: #B34E2E;
+  --sage: #2C5442;
+  --rule: #D6C3AC;
 }
 
 * {
