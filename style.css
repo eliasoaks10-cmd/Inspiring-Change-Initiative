@@ -1,100 +1,280 @@
 :root {
-  --cream: #f8f5ee;
-  --beige: #efe9dc;
-  --forest: #244a35;
-  --spruce: #496e57;
-  --text: #2c241d;
+  --paper: #F4EFE6;
+  --ivory: #FAF7F0;
+  --sage-slip: #E7ECE3;
+  --ink: #2E2D29;
+  --ink-soft: #5C5952;
+  --terracotta: #9E523A;
+  --sage: #4D6353;
+  --rule: #CEC4B3;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background-color: var(--cream);
-  color: var(--text);
-  font-family: Georgia, serif;
-  line-height: 1.6;
-  max-width: 1050px;
+  background-color: var(--paper);
+  background-image: radial-gradient(rgba(92, 89, 82, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 0 24px 60px 24px;
+  padding: 28px 24px 48px 24px;
+  line-height: 1.72;
 }
 
-header {
+.masthead {
   text-align: center;
-  padding: 32px 0 20px 0;
+  padding: 24px 12px 14px 12px;
 }
 
-header h1 {
+.eyebrow {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 1.5px;
+  text-transform: lowercase;
+  color: var(--terracotta);
+  margin: 0 0 10px 0;
+}
+
+.masthead h1 {
   margin: 0;
-  font-size: 2.2rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  font-size: 2.6rem;
+  font-weight: normal;
+  font-style: italic;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
 }
 
-header h1 a {
-  color: var(--forest);
+.masthead h1 a,
+.masthead h1 a:visited {
+  color: var(--ink);
   text-decoration: none;
 }
 
-nav {
+.tagline {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  margin: 12px 0 0 0;
+}
+
+.chapter-links {
   display: flex;
   justify-content: center;
-  gap: 32px;
-  border-top: 1px solid var(--spruce);
-  border-bottom: 3px solid var(--forest);
-  padding: 12px 0;
-  margin-bottom: 44px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px dashed var(--rule);
+  padding: 14px 0;
+  margin: 22px 0 46px 0;
 }
 
-nav a {
-  color: var(--spruce);
+.chapter-links a {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.92rem;
+  color: var(--ink);
   text-decoration: none;
-  font-weight: bold;
-  letter-spacing: 0.5px;
-  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
 }
 
-nav a.active {
-  color: var(--forest);
-  border-bottom: 2px solid var(--forest);
+.chapter-links a:hover,
+.chapter-links a.active {
+  color: var(--terracotta);
+  border-bottom: 1px solid var(--terracotta);
+}
+
+.dot {
+  color: var(--terracotta);
+  font-size: 1.1rem;
 }
 
 .page-layout {
   display: flex;
-  gap: 40px;
+  gap: 48px;
   align-items: flex-start;
 }
 
 main {
-  flex: 2;
-  font-size: 1.05rem;
+  flex: 1.8;
 }
 
 main h2 {
-  color: var(--forest);
+  font-size: 1.65rem;
+  font-weight: normal;
+  font-style: italic;
+  color: var(--sage);
+  margin: 0 0 14px 0;
+}
+
+.lead {
+  font-size: 1.18rem;
   margin-top: 0;
-  margin-bottom: 12px;
-  font-size: 1.6rem;
+}
+
+.pull-quote {
+  margin: 30px 0 30px 18px;
+  padding: 6px 0 6px 20px;
+  border-left: 3px solid var(--terracotta);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--ink);
+}
+
+.pull-quote cite {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.section-break {
+  text-align: center;
+  color: var(--terracotta);
+  letter-spacing: 6px;
+  margin: 32px 0 18px 0;
+}
+
+.quiet-note {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
 }
 
 aside {
   flex: 1;
-  position: sticky;
-  top: 24px;
+  padding-top: 10px;
 }
 
-.caption-box {
-  background-color: var(--beige);
-  border: 2px solid var(--forest);
-  border-radius: 6px;
-  padding: 18px;
-  margin-bottom: 24px;
+.scrap {
+  padding: 22px 20px;
+  margin: 0 6px 32px 6px;
+  position: relative;
 }
 
-.caption-box h3 {
-  color: var(--forest);
-  margin-top: 0;
+.scrap-label {
+  display: block;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 1.5px;
+  text-transform: lowercase;
+  color: var(--terracotta);
   margin-bottom: 8px;
 }
 
-.caption-box p {
-  font-size: 0.92rem;
-  margin-bottom: 0;
+.scrap-one {
+  background-color: var(--ivory);
+  border: 1px solid var(--rule);
+  transform: rotate(-1.5deg);
+  box-shadow: 2px 4px 0 rgba(46, 45, 41, 0.08);
+}
+
+/* small masking-tape strip on top of the first note */
+.scrap-one::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 72px;
+  height: 20px;
+  background-color: rgba(214, 200, 168, 0.72);
+  transform: translateX(-50%) rotate(3deg);
+  border-left: 1px dashed rgba(92, 89, 82, 0.2);
+  border-right: 1px dashed rgba(92, 89, 82, 0.2);
+}
+
+.scrap-one h3 {
+  margin: 0 0 8px 0;
+  font-weight: normal;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--sage);
+}
+
+.scrap-one p {
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.scrap-two {
+  background-color: var(--sage-slip);
+  border: 1px dashed var(--sage);
+  transform: rotate(1.3deg);
+}
+
+.handwritten {
+  font-family: "Segoe Print", "Bradley Hand", Georgia, cursive;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin: 0 0 10px 0;
+}
+
+.small-meta {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* styles ready for when you uncomment the photo */
+.polaroid {
+  background-color: var(--ivory);
+  padding: 10px 10px 26px 10px;
+  border: 1px solid var(--rule);
+  margin: 0 6px;
+  transform: rotate(-1deg);
+  box-shadow: 2px 4px 0 rgba(46, 45, 41, 0.08);
+}
+
+.polaroid img {
+  width: 100%;
+  display: block;
+}
+
+.polaroid figcaption {
+  font-family: "Segoe Print", "Bradley Hand", Georgia, cursive;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 10px;
+  color: var(--ink-soft);
+}
+
+.site-footer {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--rule);
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+/* neatly stack on phones */
+@media (max-width: 750px) {
+  .masthead h1 {
+    font-size: 2rem;
+  }
+
+  .page-layout {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .scrap-one,
+  .scrap-two,
+  .polaroid {
+    transform: rotate(0deg);
+    margin: 0 0 24px 0;
+  }
 }
