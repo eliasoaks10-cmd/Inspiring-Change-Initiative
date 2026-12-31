@@ -14,9 +14,9 @@
 }
 
 body {
-  background-color: var(--paper);
-  background-image: radial-gradient(rgba(92, 89, 82, 0.08) 1px, transparent 1px);
-  background-size: 22px 22px;
+ background: linear-gradient(135deg, #CBE3E8 0%, #F4EFE4 60%, #FBE7CA 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
   color: var(--ink);
   font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
   max-width: 960px;
