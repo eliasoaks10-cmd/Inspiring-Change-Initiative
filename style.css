@@ -1,35 +1,28 @@
 :root {
-  --paper: #DDE8E1;
-  --ivory: #F9FCF9;
-  --sage-slip: #ECF2DF;
-  --ink: #1C2E26;
-  --ink-soft: #486357;
-  --terracotta: #1E6F78;
-  --sage: #265941;
-  --rule: #ADC3B6;
+  --paper: #F4EFE6;
+  --ivory: #FAF7F0;
+  --sage-slip: #E7ECE3;
+  --ink: #2E2D29;
+  --ink-soft: #5C5952;
+  --terracotta: #9E523A;
+  --sage: #4D6353;
+  --rule: #CEC4B3;
 }
 
-html {
-  background-color: var(--paper);
-  background-image: none;
-  min-height: 100%;
-  padding: 0;
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: transparent;
+  background-color: var(--paper);
+  background-image: radial-gradient(rgba(92, 89, 82, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
   color: var(--ink);
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
   max-width: 960px;
   margin: 0 auto;
   padding: 28px 24px 48px 24px;
   line-height: 1.72;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-/* softens the masking tape strip for a dark background */
-.scrap-one::before {
-  background-color: rgba(234, 182, 86, 0.3);
 }
 
 .masthead {
@@ -191,7 +184,7 @@ aside {
   left: 50%;
   width: 72px;
   height: 20px;
-  background-color: rgba(185, 157, 118, 0.65);
+  background-color: rgba(214, 200, 168, 0.72);
   transform: translateX(-50%) rotate(3deg);
   border-left: 1px dashed rgba(92, 89, 82, 0.2);
   border-right: 1px dashed rgba(92, 89, 82, 0.2);
@@ -284,26 +277,4 @@ aside {
     transform: rotate(0deg);
     margin: 0 0 24px 0;
   }
-}
-
-body,
-.eyebrow,
-.tagline,
-.chapter-links a,
-.pull-quote cite,
-.quiet-note,
-.scrap-label,
-.handwritten,
-.small-meta,
-.polaroid figcaption,
-.site-footer {
-  font-family: "Avenir Next", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-}
-
-.masthead h1,
-main h2,
-.scrap-one h3 {
-  font-style: normal;
-  font-weight: 700;
-  letter-spacing: -0.02em;
 }
