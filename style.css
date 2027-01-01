@@ -1,12 +1,12 @@
 :root {
-  --paper: #DDE8E1;
-  --ivory: #F9FCF9;
-  --sage-slip: #ECF2DF;
-  --ink: #1C2E26;
-  --ink-soft: #486357;
-  --terracotta: #1E6F78;
-  --sage: #265941;
-  --rule: #ADC3B6;
+  --paper: #16202E;
+  --ivory: #1F2D40;
+  --sage-slip: #25364A;
+  --ink: #ECF1F6;
+  --ink-soft: #A3B4C7;
+  --terracotta: #EAB656;
+  --sage: #8CC5AF;
+  --rule: #344862;
 }
 
 html {
@@ -25,6 +25,11 @@ body {
   line-height: 1.72;
   border-radius: 0;
   box-shadow: none;
+}
+
+/* softens the masking tape strip for a dark background */
+.scrap-one::before {
+  background-color: rgba(234, 182, 86, 0.3);
 }
 
 /* softens the masking tape strip for a dark background */
