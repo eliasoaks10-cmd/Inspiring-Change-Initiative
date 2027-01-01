@@ -14,9 +14,11 @@
 }
 
 html {
-  background: linear-gradient(160deg, #573F2D 0%, #3C2B1E 100%);
+  background-color: var(--paper);
+  background-image: radial-gradient(circle at 50% 20%, #EDE2CE 0%, #E1D2B9 60%, #D3C0A2 100%);
+  background-attachment: fixed;
   min-height: 100%;
-  padding: 36px 18px;
+  padding: 0;
 }
 
 body {
