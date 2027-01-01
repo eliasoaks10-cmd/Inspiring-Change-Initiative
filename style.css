@@ -31,6 +31,10 @@ body {
 .scrap-one::before {
   background-color: rgba(234, 182, 86, 0.3);
 }
+/* softens the masking tape strip for a dark background */
+.scrap-one::before {
+  background-color: rgba(234, 182, 86, 0.3);
+}
 
 .masthead {
   text-align: center;
