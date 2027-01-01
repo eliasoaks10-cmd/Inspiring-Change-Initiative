@@ -279,4 +279,25 @@ aside {
     transform: rotate(0deg);
     margin: 0 0 24px 0;
   }
+
+  body,
+.eyebrow,
+.tagline,
+.chapter-links a,
+.pull-quote cite,
+.quiet-note,
+.scrap-label,
+.handwritten,
+.small-meta,
+.polaroid figcaption,
+.site-footer {
+  font-family: "Avenir Next", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+  .masthead h1,
+main h2,
+.scrap-one h3 {
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
