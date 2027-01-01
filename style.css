@@ -1,16 +1,12 @@
 :root {
-  --paper: #E4D7C1;      /* warm aged parchment */
-  --ivory: #F5EEE1;      /* cream card so note 01 stands out */
-  --sage-slip: #D5DFD0;  /* soft earthy moss green slip */
-  --ink: #2E2219;        /* deep walnut-brown text */
-  --ink-soft: #5E4B3A;   /* warm umber secondary text */
-  --terracotta: #7B4B2A; /* saddle brown accents, eyebrow, quote bar */
-  --sage: #2D4A36;       /* vintage forest green headings & dashed border */
-  --rule: #B9A386;       /* warm twine divider lines */
-}
-
-* {
-  box-sizing: border-box;
+  --paper: #D9E0D1;      /* soft vintage moss page */
+  --ivory: #F6F1E6;      /* warm cream note card */
+  --sage-slip: #E8D9C3;  /* warm cedar-tan second slip */
+  --ink: #2F241B;        /* deep walnut text */
+  --ink-soft: #594B3E;   /* muted bark brown */
+  --terracotta: #824B2C; /* earthy chestnut accents */
+  --sage: #244632;       /* deep forest green headings */
+  --rule: #A99F8B;       /* warm stone-brown dividers */
 }
 
 html {
@@ -22,16 +18,15 @@ html {
 }
 
 body {
-  background-color: #EFE5D3;
-  background-image: none;
+  background: transparent;
   color: var(--ink);
   font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
   max-width: 960px;
   margin: 0 auto;
-  padding: 36px 44px 52px 44px;
+  padding: 28px 24px 48px 24px;
   line-height: 1.72;
-  border-radius: 8px;
-  box-shadow: 0 18px 42px rgba(28, 18, 11, 0.35);
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .masthead {
