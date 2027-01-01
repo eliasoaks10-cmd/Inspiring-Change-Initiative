@@ -192,7 +192,7 @@ aside {
   left: 50%;
   width: 72px;
   height: 20px;
-  background-color: rgba(214, 200, 168, 0.72);
+  background-color: rgba(185, 157, 118, 0.65);
   transform: translateX(-50%) rotate(3deg);
   border-left: 1px dashed rgba(92, 89, 82, 0.2);
   border-right: 1px dashed rgba(92, 89, 82, 0.2);
