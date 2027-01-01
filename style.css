@@ -1,37 +1,30 @@
-/* ============================================
-   Inspiring Change Initiative — Clean Editorial
-   Cool Stone + Charcoal + Deep Slate-Pine
-   ============================================ */
-
 :root {
-  --bg: #F4F5F4;           /* neutral gallery off-white (zero brown, zero pastel) */
-  --surface: #FFFFFF;      /* crisp white panels & sidebar boxes */
-  --surface-hover: #ECEFEE;/* subtle shade shift on hover (no bounce) */
-  --ink: #17191A;          /* rich near-black charcoal for body & main title */
-  --ink-soft: #525A5E;     /* calm slate gray for secondary copy */
-  --accent: #1E3A3F;       /* deep muted slate-pine (restrained, grown-up accent) */
-  --rule: #CBD1D4;         /* crisp hairline divider lines */
-}
-
-* {
-  box-sizing: border-box;
+  --paper: #DDE8E1;
+  --ivory: #F9FCF9;
+  --sage-slip: #ECF2DF;
+  --ink: #1C2E26;
+  --ink-soft: #486357;
+  --terracotta: #1E6F78;
+  --sage: #265941;
+  --rule: #ADC3B6;
 }
 
 html {
-  background-color: var(--bg);
+  background-color: var(--paper);
+  background-image: none;
   min-height: 100%;
+  padding: 0;
 }
 
 body {
-  background-color: transparent;
+  background: transparent;
   color: var(--ink);
-  font-family: "Helvetica Neue", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.72;
-  max-width: 1000px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 48px 28px 72px 28px;
-  -webkit-font-smoothing: antialiased;
+  padding: 28px 24px 48px 24px;
+  line-height: 1.72;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 a:focus-visible {
