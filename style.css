@@ -286,7 +286,13 @@ aside {
   }
 }
 
-body,
+body {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.masthead h1,
+main h2,
+.scrap-one h3,
 .eyebrow,
 .tagline,
 .chapter-links a,
@@ -297,13 +303,15 @@ body,
 .small-meta,
 .polaroid figcaption,
 .site-footer {
-  font-family: "Gill Sans", "Trebuchet MS", "Segoe UI", sans-serif;
+  font-family: "Avenir Next", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
 .masthead h1,
 main h2,
 .scrap-one h3 {
   font-style: normal;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
   letter-spacing: 0.01em;
 }
