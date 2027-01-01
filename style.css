@@ -1,17 +1,16 @@
 :root {
-  --paper: #D9E0D1;      /* soft vintage moss page */
-  --ivory: #F6F1E6;      /* warm cream note card */
-  --sage-slip: #E8D9C3;  /* warm cedar-tan second slip */
-  --ink: #2F241B;        /* deep walnut text */
-  --ink-soft: #594B3E;   /* muted bark brown */
-  --terracotta: #824B2C; /* earthy chestnut accents */
-  --sage: #244632;       /* deep forest green headings */
-  --rule: #A99F8B;       /* warm stone-brown dividers */
+  --paper: #DCE9EB;
+  --ivory: #F8FBFC;
+  --sage-slip: #F9EEDD;
+  --ink: #1D2E33;
+  --ink-soft: #4B636B;
+  --terracotta: #C25E3A;
+  --sage: #1B5E63;
+  --rule: #A9C2C7;
 }
 
 html {
-  background-color: var(--paper);
-  background-image: radial-gradient(circle at 50% 20%, #EDE2CE 0%, #E1D2B9 60%, #D3C0A2 100%);
+  background: linear-gradient(145deg, #D2E6EA 0%, #EEF4F2 55%, #F7ECDA 100%);
   background-attachment: fixed;
   min-height: 100%;
   padding: 0;
@@ -20,7 +19,6 @@ html {
 body {
   background: transparent;
   color: var(--ink);
-  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
   max-width: 960px;
   margin: 0 auto;
   padding: 28px 24px 48px 24px;
